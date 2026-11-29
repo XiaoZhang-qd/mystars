@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-28 05:03 UTC",
+  "update_time": "2026-11-29 04:00 UTC",
   "repos": [
     {
       "description": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
@@ -2473,7 +2473,7 @@
       "color": "#89e051"
     },
     {
-      "description": "🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "full_name": "ohmyzsh/ohmyzsh",
       "html_url": "https://github.com/ohmyzsh/ohmyzsh",
       "language": "Shell",
