@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-29 04:00 UTC",
+  "update_time": "2026-11-30 04:35 UTC",
   "repos": [
     {
       "description": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
@@ -1073,7 +1073,7 @@
       "color": "#f1e05a"
     },
     {
-      "description": "Turn your Telegram account into an unlimited, secure cloud storage drive. an Open-source desktop app built with Tauri, Rust, and React.",
+      "description": "Turn your Telegram account into an unlimited, secure cloud storage drive. An Open-source desktop app built with Tauri, Rust, and React.",
       "full_name": "caamer20/Telegram-Drive",
       "html_url": "https://github.com/caamer20/Telegram-Drive",
       "language": "Rust",
@@ -1942,8 +1942,8 @@
     },
     {
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
-      "full_name": "Vialibrex/FlClash",
-      "html_url": "https://github.com/Vialibrex/FlClash",
+      "full_name": "concord-net/FlClash",
+      "html_url": "https://github.com/concord-net/FlClash",
       "language": "Dart",
       "color": "#00B4AB"
     },
