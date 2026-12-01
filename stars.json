@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-30 04:35 UTC",
+  "update_time": "2026-12-01 12:25 UTC",
   "repos": [
     {
       "description": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
@@ -2424,7 +2424,7 @@
       "color": "#F05138"
     },
     {
-      "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "full_name": "koala73/worldmonitor",
       "html_url": "https://github.com/koala73/worldmonitor",
       "language": "TypeScript",
