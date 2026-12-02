@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-01 12:25 UTC",
+  "update_time": "2026-12-02 18:38 UTC",
   "repos": [
     {
       "description": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
@@ -1564,8 +1564,8 @@
     },
     {
       "description": "CVE-2026-8461",
-      "full_name": "ashrafzaryouh/CVE-2026-8461",
-      "html_url": "https://github.com/ashrafzaryouh/CVE-2026-8461",
+      "full_name": "achrafzaryouh/CVE-2026-8461",
+      "html_url": "https://github.com/achrafzaryouh/CVE-2026-8461",
       "language": "Python",
       "color": "#3572A5"
     },
