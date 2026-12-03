@@ -140,6 +140,46 @@
       transition: box-shadow 0.2s, background 0.2s, border-color 0.2s;
     }
     .repo-item:hover { box-shadow: var(--card-hover-shadow); }
+    .repo-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .repo-main { flex: 1; min-width: 0; }
+    .repo-author {
+      display: block;
+      flex: 0 0 48px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      transition: transform .2s ease, border-color .2s ease;
+    }
+    .repo-author:hover { transform: scale(1.08); border-color: var(--link); }
+    .repo-author img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .repo-actions { display: flex; align-items: center; gap: 8px; }
+    #random-repo {
+      flex-shrink: 0;
+      min-height: 40px;
+      padding: 0 13px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--theme-btn-bg);
+      color: var(--text);
+      font-size: 14px;
+      cursor: pointer;
+      transition: background .2s, border-color .2s, transform .2s;
+    }
+    #random-repo:hover { background: var(--theme-btn-hover); border-color: var(--link); }
+    #random-repo:active { transform: scale(.97); }
+    @media (max-width: 480px) {
+      .repo-item { padding: 14px; }
+      .repo-content { gap: 10px; }
+      .repo-author { flex-basis: 42px; width: 42px; height: 42px; }
+      #random-repo { padding: 0 10px; font-size: 13px; }
+    }
     .repo-name {
       font-size: 17px;
       font-weight: 600;
@@ -210,7 +250,10 @@
     <div class="update-time" id="update-time">加载中...</div>
     <div class="search-bar">
       <input type="text" id="search-input" placeholder="搜索仓库名或描述...">
-      <button id="theme-toggle" title="切换主题">🌓</button>
+      <div class="repo-actions">
+        <button id="random-repo" type="button" title="随机打开一个仓库">🎲 试试手气</button>
+        <button id="theme-toggle" title="切换主题">🌓</button>
+      </div>
     </div>
   </header>
   
@@ -265,18 +308,27 @@
     var timeEl = document.getElementById('update-time');
     var starsData = [];
 
+    var visibleRepos = [];
+
     function renderList(data) {
+      visibleRepos = data;
       var html = '';
       for (var i = 0; i < data.length; i++) {
         var item = data[i];
         var desc = item.description || '暂无描述';
         var lang = item.language || '未标注';
         var color = item.color || '#cccccc';
-        html += '<li class="repo-item">';
-        html += '<a href="' + item.html_url + '" target="_blank" class="repo-name">' + escapeHtml(item.full_name) + '</a>';
-        html += '<span class="repo-lang"><span class="lang-dot" style="background:' + color + '"></span>' + escapeHtml(lang) + '</span>';
+        var owner = (item.full_name || '').split('/')[0];
+        var ownerUrl = 'https://github.com/' + encodeURIComponent(owner);
+        var avatarUrl = 'https://github.com/' + encodeURIComponent(owner) + '.png?size=96';
+        html += '<li class="repo-item"><div class="repo-content"><div class="repo-main">';
+        html += '<a href="' + escapeHtml(item.html_url || '#') + '" target="_blank" rel="noopener noreferrer" class="repo-name">' + escapeHtml(item.full_name || '') + '</a>';
+        html += '<span class="repo-lang"><span class="lang-dot" style="background:' + escapeHtml(color) + '"></span>' + escapeHtml(lang) + '</span>';
         html += '<p class="repo-desc">' + escapeHtml(desc) + '</p>';
-        html += '</li>';
+        html += '</div>';
+        html += '<a class="repo-author" href="' + escapeHtml(ownerUrl) + '" target="_blank" rel="noopener noreferrer" title="访问 ' + escapeHtml(owner) + ' 的 GitHub 主页">';
+        html += '<img src="' + escapeHtml(avatarUrl) + '" alt="' + escapeHtml(owner) + ' 的头像" loading="lazy" referrerpolicy="no-referrer">';
+        html += '</a></div></li>';
       }
       listEl.innerHTML = html;
     }
@@ -291,6 +343,18 @@
       .catch(function() {
         listEl.innerHTML = '<li class="repo-item"><p>数据加载失败，请刷新重试</p></li>';
       });
+
+    document.getElementById('random-repo').addEventListener('click', function() {
+      if (!visibleRepos.length) {
+        alert('当前没有可随机选择的仓库');
+        return;
+      }
+      var candidates = visibleRepos;
+      var selected = candidates[Math.floor(Math.random() * candidates.length)];
+      if (selected && selected.html_url) {
+        window.open(selected.html_url, '_blank', 'noopener,noreferrer');
+      }
+    });
 
     var input = document.getElementById('search-input');
     input.addEventListener('input', function(e) {
