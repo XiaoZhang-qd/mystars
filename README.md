@@ -38,7 +38,8 @@ mystars/                      # 项目主目录
 ├── index.html                # 网页主体：HTML、CSS、JavaScript
 ├── stars.json                # GitHub Stars 仓库数据
 ├── sync_stars.py             # Python 独立同步脚本(可本地运行)
-└── README.md                 # 项目说明与使用文档
+├── README.md                 # 项目说明与使用文档
+└── LICENSE                   # MIT 开源许可证
 ```
 
 ## 📦 数据格式
