@@ -90,7 +90,7 @@ http://localhost:8000
 
 ## 📄 License
 
-本项目代码以 [MIT License](LICENSE) 发布（如果仓库尚未添加 LICENSE 文件，请以仓库实际授权声明为准）。
+本项目代码以 [MIT License](LICENSE) 发布。
 
 ---
 
