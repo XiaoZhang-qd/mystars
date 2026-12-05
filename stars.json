@@ -1,6 +1,13 @@
 {
-  "update_time": "2026-12-04 11:42 UTC",
+  "update_time": "2026-12-05 04:47 UTC",
   "repos": [
+    {
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "full_name": "mxhm11cr/WSM",
+      "html_url": "https://github.com/mxhm11cr/WSM",
+      "language": "C++",
+      "color": "#f34b7d"
+    },
     {
       "description": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
       "full_name": "jamesondh/chimera-vocal-synth",
