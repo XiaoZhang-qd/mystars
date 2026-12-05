@@ -69,19 +69,24 @@ cd mystars
 ```
 将你的GitHub Token作为环境变量设置到GH_TOKEN:
 
-- Powershell```shell
+- Powershell
+```shell
 $env:GH_TOKEN = "Your GitHub Token"
 ```
-- CMD```shell
+- CMD
+```shell
 set GH_TOKEN=Your GitHub Token
 ```
-- sh/bash/zsh```shell
+- sh/bash/zsh
+```shell
 export GH_TOKEN="Your GitHub Token"
 ```
-- fish```shell
+- fish
+```shell
 set -x GH_TOKEN="Your GitHub Token"
 ```
-- csh/tcsh```shell
+- csh/tcsh
+```shell
 setenv GH_TOKEN="Your GitHub Token"
 ```
 
