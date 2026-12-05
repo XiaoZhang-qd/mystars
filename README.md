@@ -63,9 +63,31 @@ mystars/
 
 本项目是纯静态网页。你可以直接克隆仓库：
 
-```bash
+```shell
 git clone https://github.com/XiaoZhang-qd/mystars.git
 cd mystars
+```
+将你的GitHub Token作为环境变量设置到GH_TOKEN:
+
+- Powershell```shell
+$env:GH_TOKEN = "Your GitHub Token"
+```
+- CMD```shell
+set GH_TOKEN=Your GitHub Token
+```
+- sh/bash/zsh```shell
+export GH_TOKEN="Your GitHub Token"
+```
+- fish```shell
+set -x GH_TOKEN="Your GitHub Token"
+```
+- csh/tcsh```shell
+setenv GH_TOKEN="Your GitHub Token"
+```
+
+运行:
+```shell
+python3 sync_stars.py
 ```
 
 使用浏览器打开 `index.html` 即可查看页面。若浏览器限制本地文件读取，也可以启动一个简单的静态 HTTP 服务：
