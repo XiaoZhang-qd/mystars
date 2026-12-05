@@ -30,10 +30,15 @@
 ## 🧩 项目结构
 
 ```text
-mystars/
-├── index.html   # 页面结构、样式和交互逻辑
-├── stars.json   # GitHub Stars 仓库数据
-└── README.md    # 项目说明
+mystars/                      # 项目主目录
+├── .github/
+│   └── workflows/
+│       └── sync-stars.yml    # GitHub Actions 自动同步工作流
+│
+├── index.html                # 网页主体：HTML、CSS、JavaScript
+├── stars.json                # GitHub Stars 仓库数据
+├── sync_stars.py             # Python 独立同步脚本(可本地运行)
+└── README.md                 # 项目说明与使用文档
 ```
 
 ## 📦 数据格式
@@ -85,11 +90,11 @@ export GH_TOKEN="Your GitHub Token"
 ```
 - fish
 ```shell
-set -x GH_TOKEN="Your GitHub Token"
+set -x GH_TOKEN "Your GitHub Token"
 ```
 - csh/tcsh
 ```shell
-setenv GH_TOKEN="Your GitHub Token"
+setenv GH_TOKEN "Your GitHub Token"
 ```
 
 运行:
