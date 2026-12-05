@@ -61,6 +61,8 @@ mystars/
 
 ## 🛠️ 本地运行
 
+先去[https://github.com/settings/tokens](https://github.com/settings/tokens)设置或者获取一个Github token
+
 本项目是纯静态网页。你可以直接克隆仓库：
 
 ```shell
