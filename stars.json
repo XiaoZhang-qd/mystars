@@ -1,6 +1,13 @@
 {
-  "update_time": "2026-12-05 04:47 UTC",
+  "update_time": "2026-12-06 04:21 UTC",
   "repos": [
+    {
+      "description": "🇨🇳 Chinese sticker pack,More joy / 表情包的博物馆, Github最有毒的仓库, 中国表情包大集合, 聚欢乐~",
+      "full_name": "zhaoolee/ChineseBQB",
+      "html_url": "https://github.com/zhaoolee/ChineseBQB",
+      "language": "TypeScript",
+      "color": "#3178c6"
+    },
     {
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "full_name": "mxhm11cr/WSM",
@@ -604,7 +611,7 @@
       "color": "#F05138"
     },
     {
-      "description": "Deploy Xcode-built apps beyond the local network — install signed iOS apps from macOS to a paired iPhone over Tailscale, including across Wi-Fi-to-5G roaming.",
+      "description": "A persistent remote-control channel between a Mac and a paired iPhone over a private network. Agents can directly operate the phone, read its screen, tap and swipe, and choose each next action. The same channel supports signed installs, native tests and live diagnostics.",
       "full_name": "lyo-zjz/iOS-OTA",
       "html_url": "https://github.com/lyo-zjz/iOS-OTA",
       "language": "Go",
