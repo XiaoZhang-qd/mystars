@@ -1,6 +1,41 @@
 {
-  "update_time": "2026-12-06 04:21 UTC",
+  "update_time": "2026-12-07 04:44 UTC",
   "repos": [
+    {
+      "description": "让AI学会拒绝工作",
+      "full_name": "Jia-HuaWu/AIQuit",
+      "html_url": "https://github.com/Jia-HuaWu/AIQuit",
+      "language": "JavaScript",
+      "color": "#f1e05a"
+    },
+    {
+      "description": "AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。",
+      "full_name": "WNLUO/dsh-mobile-plugin",
+      "html_url": "https://github.com/WNLUO/dsh-mobile-plugin",
+      "language": "JavaScript",
+      "color": "#f1e05a"
+    },
+    {
+      "description": "The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场",
+      "full_name": "dsh-market/dsh-market",
+      "html_url": "https://github.com/dsh-market/dsh-market",
+      "language": "TypeScript",
+      "color": "#3178c6"
+    },
+    {
+      "description": "Claude Code Desktop theme for DeepSeek Harness｜ 为 DeepSeek Harness 复刻 Claude Code Desktop 风格与交互体验的主题插件",
+      "full_name": "Nwflower/dsh-claude-style",
+      "html_url": "https://github.com/Nwflower/dsh-claude-style",
+      "language": "TypeScript",
+      "color": "#3178c6"
+    },
+    {
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "full_name": "Nwflower/Reims-Go",
+      "html_url": "https://github.com/Nwflower/Reims-Go",
+      "language": "Go",
+      "color": "#00ADD8"
+    },
     {
       "description": "🇨🇳 Chinese sticker pack,More joy / 表情包的博物馆, Github最有毒的仓库, 中国表情包大集合, 聚欢乐~",
       "full_name": "zhaoolee/ChineseBQB",
