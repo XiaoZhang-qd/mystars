@@ -1,6 +1,27 @@
 {
-  "update_time": "2026-12-07 04:44 UTC",
+  "update_time": "2026-12-08 08:42 UTC",
   "repos": [
+    {
+      "description": "Self-hosted game stream host for Moonlight.",
+      "full_name": "SunshineStream/Sunshine",
+      "html_url": "https://github.com/SunshineStream/Sunshine",
+      "language": "C++",
+      "color": "#f34b7d"
+    },
+    {
+      "description": "高性能中国手机号码归属地精简查询库",
+      "full_name": "vla/ChinaMobilePhoneRegion",
+      "html_url": "https://github.com/vla/ChinaMobilePhoneRegion",
+      "language": "C#",
+      "color": "#7355dd"
+    },
+    {
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "full_name": "atomsprout/vphone-windows",
+      "html_url": "https://github.com/atomsprout/vphone-windows",
+      "language": "PowerShell",
+      "color": "#012456"
+    },
     {
       "description": "让AI学会拒绝工作",
       "full_name": "Jia-HuaWu/AIQuit",
@@ -1514,7 +1535,7 @@
       "color": "#89e051"
     },
     {
-      "description": "ServerBox - high performance server toolbox app & server written in Flutter & Rust.",
+      "description": "ServerBox - high performance server toolbox app(on Desktop/Mobile) & server written in Flutter & Rust.",
       "full_name": "lollipopkit/flutter_server_box",
       "html_url": "https://github.com/lollipopkit/flutter_server_box",
       "language": "Dart",
