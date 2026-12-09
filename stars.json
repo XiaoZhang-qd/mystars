@@ -1,6 +1,13 @@
 {
-  "update_time": "2026-12-08 08:42 UTC",
+  "update_time": "2026-12-09 08:02 UTC",
   "repos": [
+    {
+      "description": "Orbot VPN app for iOS",
+      "full_name": "guardianproject/orbot-apple",
+      "html_url": "https://github.com/guardianproject/orbot-apple",
+      "language": "Swift",
+      "color": "#F05138"
+    },
     {
       "description": "Self-hosted game stream host for Moonlight.",
       "full_name": "SunshineStream/Sunshine",
