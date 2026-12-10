@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-09 08:02 UTC",
+  "update_time": "2026-12-10 11:38 UTC",
   "repos": [
     {
       "description": "Orbot VPN app for iOS",
@@ -26,8 +26,8 @@
       "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
       "full_name": "atomsprout/vphone-windows",
       "html_url": "https://github.com/atomsprout/vphone-windows",
-      "language": "PowerShell",
-      "color": "#012456"
+      "language": "Swift",
+      "color": "#F05138"
     },
     {
       "description": "让AI学会拒绝工作",
