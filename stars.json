@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-10 11:38 UTC",
+  "update_time": "2026-12-11 12:23 UTC",
   "repos": [
     {
       "description": "Orbot VPN app for iOS",
@@ -72,7 +72,7 @@
       "color": "#3178c6"
     },
     {
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
       "full_name": "mxhm11cr/WSM",
       "html_url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
@@ -1542,7 +1542,7 @@
       "color": "#89e051"
     },
     {
-      "description": "ServerBox - high performance server toolbox app(on Desktop/Mobile) & server written in Flutter & Rust.",
+      "description": "ServerBox — Cross-platform server management app & self-hosted Monitor (browser desktop, metrics, SSH/Mosh, Docker, PVE/BMC & AI Agent) in Flutter & Rust.",
       "full_name": "lollipopkit/flutter_server_box",
       "html_url": "https://github.com/lollipopkit/flutter_server_box",
       "language": "Dart",
