@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-11 12:23 UTC",
+  "update_time": "2026-12-12 12:32 UTC",
   "repos": [
     {
       "description": "Orbot VPN app for iOS",
@@ -394,7 +394,7 @@
       "color": "#F05138"
     },
     {
-      "description": "Automate with computer use agent (ComputerUse / CUA) for macOS, Windows, Linux, Browser, iOS & Android. It sees the screen, clicks, types, browses and writes the code too. One agent, every computer.",
+      "description": "Computer-use ecosystem for every OS: one agent to control your phone, browser, code, and PC",
       "full_name": "ComputerUseAgent/AutoCua",
       "html_url": "https://github.com/ComputerUseAgent/AutoCua",
       "language": "Rust",
