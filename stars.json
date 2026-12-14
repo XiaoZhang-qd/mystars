@@ -1,6 +1,13 @@
 {
-  "update_time": "2026-12-13 10:21 UTC",
+  "update_time": "2026-12-14 11:06 UTC",
   "repos": [
+    {
+      "description": "BruceButBetter — DIY Flipper Zero on ESP32-S3 N16R8. Downstream Bruce fork: Sub-GHz, NFC/RFID, IR, WiFi/BLE, NRF24 & Si5351 in one device. Browser flasher included.",
+      "full_name": "Yoursel71/BruceButBetter",
+      "html_url": "https://github.com/Yoursel71/BruceButBetter",
+      "language": "C++",
+      "color": "#f34b7d"
+    },
     {
       "description": "Orbot VPN app for iOS",
       "full_name": "guardianproject/orbot-apple",
