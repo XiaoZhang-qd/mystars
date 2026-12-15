@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-14 11:06 UTC",
+  "update_time": "2026-12-15 17:06 UTC",
   "repos": [
     {
       "description": "BruceButBetter — DIY Flipper Zero on ESP32-S3 N16R8. Downstream Bruce fork: Sub-GHz, NFC/RFID, IR, WiFi/BLE, NRF24 & Si5351 in one device. Browser flasher included.",
@@ -79,7 +79,7 @@
       "color": "#3178c6"
     },
     {
-      "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "full_name": "mxhm11cr/WSM",
       "html_url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
@@ -268,7 +268,7 @@
       "color": "#F05138"
     },
     {
-      "description": "lightweight 64bit architecture",
+      "description": "lightweight 64bit computer architecture",
       "full_name": "emexlab/emex64",
       "html_url": "https://github.com/emexlab/emex64",
       "language": "C",
@@ -401,7 +401,7 @@
       "color": "#F05138"
     },
     {
-      "description": "Computer-use ecosystem for every OS: agent to control your phone, browser, code, and PC",
+      "description": "CUA built for humans: a computer-use ecosystem for every OS to control your computer, phone, browser, write/debug code.",
       "full_name": "ComputerUseAgent/AutoCua",
       "html_url": "https://github.com/ComputerUseAgent/AutoCua",
       "language": "Rust",
@@ -931,13 +931,6 @@
       "html_url": "https://github.com/test1ng-guy/iOS-sandbox-explorer",
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "description": "修改 Apple 网络定位（gs-loc）返回坐标 · 支持 Surge / Quantumult X / Loon / Stash · 快捷指令一键设置/恢复定位",
-      "full_name": "Yu9191/wloc",
-      "html_url": "https://github.com/Yu9191/wloc",
-      "language": "JavaScript",
-      "color": "#f1e05a"
     },
     {
       "description": "Use your web browser to encrypt and decrypt files.",
