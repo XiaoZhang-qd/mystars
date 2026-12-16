@@ -1,6 +1,27 @@
 {
-  "update_time": "2026-12-15 17:06 UTC",
+  "update_time": "2026-12-16 10:21 UTC",
   "repos": [
+    {
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "full_name": "heygen-com/hyperframes",
+      "html_url": "https://github.com/heygen-com/hyperframes",
+      "language": "TypeScript",
+      "color": "#3178c6"
+    },
+    {
+      "description": "Autonomous Hacking Agent for Red Team",
+      "full_name": "BitterSecurity/Decepticon",
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "language": "Python",
+      "color": "#3572A5"
+    },
+    {
+      "description": "轻松访问校内网络资源，无需繁琐设置，只需粘贴链接，常规网址即刻转化为您学校的Web VPN网址。",
+      "full_name": "lcandy2/webvpn-converter",
+      "html_url": "https://github.com/lcandy2/webvpn-converter",
+      "language": "TypeScript",
+      "color": "#3178c6"
+    },
     {
       "description": "BruceButBetter — DIY Flipper Zero on ESP32-S3 N16R8. Downstream Bruce fork: Sub-GHz, NFC/RFID, IR, WiFi/BLE, NRF24 & Si5351 in one device. Browser flasher included.",
       "full_name": "Yoursel71/BruceButBetter",
@@ -1542,9 +1563,9 @@
       "color": "#89e051"
     },
     {
-      "description": "ServerBox — Cross-platform server management app & self-hosted Monitor (browser desktop, metrics, SSH/Mosh, Docker, PVE/BMC & AI Agent) in Flutter & Rust.",
-      "full_name": "lollipopkit/flutter_server_box",
-      "html_url": "https://github.com/lollipopkit/flutter_server_box",
+      "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
+      "full_name": "lollipopkit/ServerBox",
+      "html_url": "https://github.com/lollipopkit/ServerBox",
       "language": "Dart",
       "color": "#00B4AB"
     },
