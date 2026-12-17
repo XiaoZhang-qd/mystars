@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-16 10:21 UTC",
+  "update_time": "2026-12-17 03:35 UTC",
   "repos": [
     {
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -2361,7 +2361,7 @@
       "color": "#b07219"
     },
     {
-      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
       "full_name": "AstrBotDevs/AstrBot",
       "html_url": "https://github.com/AstrBotDevs/AstrBot",
       "language": "Python",
