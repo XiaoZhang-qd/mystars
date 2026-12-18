@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-17 03:35 UTC",
+  "update_time": "2026-12-18 02:49 UTC",
   "repos": [
     {
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -1003,11 +1003,11 @@
       "color": "#e34c26"
     },
     {
-      "description": "CFData-Web 是一个基于 Go 开发的 Cloudflare IP 测试与筛选工具",
+      "description": "CFData-Web 是一个基于 Go 的 CF IP 测试与筛选工具，提供 Web UI 与 CLI 两种形态。",
       "full_name": "PoemMisty/CFData-WEB",
       "html_url": "https://github.com/PoemMisty/CFData-WEB",
-      "language": "HTML",
-      "color": "#e34c26"
+      "language": "Go",
+      "color": "#00ADD8"
     },
     {
       "description": "Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager.",
@@ -2126,8 +2126,8 @@
       "description": "⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.",
       "full_name": "webhooksite/webhook.site",
       "html_url": "https://github.com/webhooksite/webhook.site",
-      "language": "JavaScript",
-      "color": "#f1e05a"
+      "language": "PHP",
+      "color": "#4F5D95"
     },
     {
       "description": "NGINX RCE exploits",
