@@ -1,6 +1,27 @@
 {
-  "update_time": "2026-12-20 02:28 UTC",
+  "update_time": "2026-12-21 02:46 UTC",
   "repos": [
+    {
+      "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+      "full_name": "huami1314/GestaltX",
+      "html_url": "https://github.com/huami1314/GestaltX",
+      "language": "Swift",
+      "color": "#F05138"
+    },
+    {
+      "description": "LilaShift · 紫序 — Open-source iOS toolkit for device diagnostics, customization, network analysis, IPA auditing and developer utilities.",
+      "full_name": "fafa888uk/LilaShift-3.0",
+      "html_url": "https://github.com/fafa888uk/LilaShift-3.0",
+      "language": "Swift",
+      "color": "#F05138"
+    },
+    {
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "full_name": "khanhduytran0/3uFPSync",
+      "html_url": "https://github.com/khanhduytran0/3uFPSync",
+      "language": "Python",
+      "color": "#3572A5"
+    },
     {
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "full_name": "heygen-com/hyperframes",
@@ -100,7 +121,7 @@
       "color": "#3178c6"
     },
     {
-      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "full_name": "mxhm11cr/WSM",
       "html_url": "https://github.com/mxhm11cr/WSM",
       "language": "C++",
@@ -1181,8 +1202,8 @@
       "description": null,
       "full_name": "iab0x00/ProxyRules",
       "html_url": "https://github.com/iab0x00/ProxyRules",
-      "language": null,
-      "color": "#cccccc"
+      "language": "JavaScript",
+      "color": "#f1e05a"
     },
     {
       "description": "小火箭配色与配置",
