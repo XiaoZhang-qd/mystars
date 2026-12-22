@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-21 02:46 UTC",
+  "update_time": "2026-12-22 04:27 UTC",
   "repos": [
     {
       "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
@@ -23,7 +23,7 @@
       "color": "#3572A5"
     },
     {
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "full_name": "heygen-com/hyperframes",
       "html_url": "https://github.com/heygen-com/hyperframes",
       "language": "TypeScript",
@@ -1683,8 +1683,8 @@
     },
     {
       "description": "CVE-2026-8461",
-      "full_name": "achrafzaryouh/CVE-2026-8461",
-      "html_url": "https://github.com/achrafzaryouh/CVE-2026-8461",
+      "full_name": "ashrafzaryouh/CVE-2026-8461",
+      "html_url": "https://github.com/ashrafzaryouh/CVE-2026-8461",
       "language": "Python",
       "color": "#3572A5"
     },
