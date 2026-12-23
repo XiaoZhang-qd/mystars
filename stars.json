@@ -1,6 +1,13 @@
 {
-  "update_time": "2026-12-22 04:27 UTC",
+  "update_time": "2026-12-23 03:43 UTC",
   "repos": [
+    {
+      "description": "exploit for cve-2025-43529",
+      "full_name": "jir4vv1t/CVE-2025-43529",
+      "html_url": "https://github.com/jir4vv1t/CVE-2025-43529",
+      "language": "HTML",
+      "color": "#e34c26"
+    },
     {
       "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
       "full_name": "huami1314/GestaltX",
@@ -9,7 +16,7 @@
       "color": "#F05138"
     },
     {
-      "description": "LilaShift · 紫序 — Open-source iOS toolkit for device diagnostics, customization, network analysis, IPA auditing and developer utilities.",
+      "description": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
       "full_name": "fafa888uk/LilaShift-3.0",
       "html_url": "https://github.com/fafa888uk/LilaShift-3.0",
       "language": "Swift",
@@ -2382,7 +2389,7 @@
       "color": "#b07219"
     },
     {
-      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
+      "description": "在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
       "full_name": "AstrBotDevs/AstrBot",
       "html_url": "https://github.com/AstrBotDevs/AstrBot",
       "language": "Python",
