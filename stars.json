@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-23 03:43 UTC",
+  "update_time": "2026-12-24 03:46 UTC",
   "repos": [
     {
       "description": "exploit for cve-2025-43529",
@@ -9,7 +9,7 @@
       "color": "#e34c26"
     },
     {
-      "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+      "description": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
       "full_name": "huami1314/GestaltX",
       "html_url": "https://github.com/huami1314/GestaltX",
       "language": "Swift",
