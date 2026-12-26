@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-25 03:29 UTC",
+  "update_time": "2026-12-26 03:28 UTC",
   "repos": [
     {
       "description": "双卡 iPhone Carrier Bundle 符号链接切换工具（CMCC / CMHK / CTM / NonPublic），内嵌 worse_query + hotd0g；外卡测速专项，风险自负。",
@@ -37,7 +37,7 @@
       "color": "#F05138"
     },
     {
-      "description": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
+      "description": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。",
       "full_name": "fafa888uk/LilaShift-3.0",
       "html_url": "https://github.com/fafa888uk/LilaShift-3.0",
       "language": "Swift",
@@ -1055,8 +1055,8 @@
       "description": "CFData-Web 是一个基于 Go 的 CF IP 测试与筛选工具，提供 Web UI 与 CLI 两种形态。",
       "full_name": "PoemMisty/CFData-WEB",
       "html_url": "https://github.com/PoemMisty/CFData-WEB",
-      "language": "Go",
-      "color": "#00ADD8"
+      "language": "HTML",
+      "color": "#e34c26"
     },
     {
       "description": "Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager.",
@@ -1524,8 +1524,8 @@
       "description": " 🐳🐱Docker  Clash: 主流协议平台全兼容，内置精美UI面板，一键部署，世界触手可及。✨",
       "full_name": "gangz1o/clash4docker",
       "html_url": "https://github.com/gangz1o/clash4docker",
-      "language": "Shell",
-      "color": "#89e051"
+      "language": "TypeScript",
+      "color": "#3178c6"
     },
     {
       "description": "iptv最新可用直播源,支持iptv4/iptv6双栈访问。直播电视系统，这里有折腾好的，直接下载用吧。直播电视app电视手机全部兼容。",
@@ -2410,7 +2410,7 @@
       "color": "#b07219"
     },
     {
-      "description": "在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
+      "description": "在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
       "full_name": "AstrBotDevs/AstrBot",
       "html_url": "https://github.com/AstrBotDevs/AstrBot",
       "language": "Python",
