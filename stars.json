@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-26 03:28 UTC",
+  "update_time": "2026-12-27 02:56 UTC",
   "repos": [
     {
       "description": "双卡 iPhone Carrier Bundle 符号链接切换工具（CMCC / CMHK / CTM / NonPublic），内嵌 worse_query + hotd0g；外卡测速专项，风险自负。",
@@ -1759,9 +1759,9 @@
       "color": "#cccccc"
     },
     {
-      "description": "Filza Jailed Darksword, support iOS 17.0-26.0.1. This repo open source the tweak inject into the Filza iPA (4.0.0 and back, 4.0.2 seems crash something)",
-      "full_name": "34306/FilzaJailedDS",
-      "html_url": "https://github.com/34306/FilzaJailedDS",
+      "description": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
+      "full_name": "34306/FilzaJailed27",
+      "html_url": "https://github.com/34306/FilzaJailed27",
       "language": "Objective-C",
       "color": "#438eff"
     },
