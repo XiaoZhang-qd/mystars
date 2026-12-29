@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-28 03:29 UTC",
+  "update_time": "2026-12-29 05:00 UTC",
   "repos": [
     {
       "description": "双卡 iPhone Carrier Bundle 符号链接切换工具（CMCC / CMHK / CTM / NonPublic），内嵌 worse_query + hotd0g；外卡测速专项，风险自负。",
@@ -1521,7 +1521,7 @@
       "color": "#384d54"
     },
     {
-      "description": " 🐳🐱Docker  Clash: 主流协议平台全兼容，内置精美UI面板，一键部署，世界触手可及。✨",
+      "description": "🐳🐱 glash：专为 Docker / NAS / Linux / OpenWrt 打造的下一代一体化 Mihomo (Clash) 代理控制中心｜零配置开箱、延迟+IP风控智能选路、多机场融合、fw4 透明网关 ✨",
       "full_name": "gangz1o/clash4docker",
       "html_url": "https://github.com/gangz1o/clash4docker",
       "language": "TypeScript",
