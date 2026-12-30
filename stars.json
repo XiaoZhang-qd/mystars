@@ -1,6 +1,13 @@
 {
-  "update_time": "2026-12-29 05:00 UTC",
+  "update_time": "2026-12-30 03:49 UTC",
   "repos": [
+    {
+      "description": "Run unmodified Linux CLI and GUI applications (Wayland and rootless X11) on non-rooted Android devices without Termux, proot/ptrace, or a virtual machine.",
+      "full_name": "Era-Nova/oronix",
+      "html_url": "https://github.com/Era-Nova/oronix",
+      "language": "Java",
+      "color": "#b07219"
+    },
     {
       "description": "双卡 iPhone Carrier Bundle 符号链接切换工具（CMCC / CMHK / CTM / NonPublic），内嵌 worse_query + hotd0g；外卡测速专项，风险自负。",
       "full_name": "campsv/CarrierSwitch",
@@ -1524,8 +1531,8 @@
       "description": "🐳🐱 glash：专为 Docker / NAS / Linux / OpenWrt 打造的下一代一体化 Mihomo (Clash) 代理控制中心｜零配置开箱、延迟+IP风控智能选路、多机场融合、fw4 透明网关 ✨",
       "full_name": "gangz1o/clash4docker",
       "html_url": "https://github.com/gangz1o/clash4docker",
-      "language": "TypeScript",
-      "color": "#3178c6"
+      "language": "Go",
+      "color": "#00ADD8"
     },
     {
       "description": "iptv最新可用直播源,支持iptv4/iptv6双栈访问。直播电视系统，这里有折腾好的，直接下载用吧。直播电视app电视手机全部兼容。",
