@@ -1,6 +1,20 @@
 {
-  "update_time": "2026-12-30 03:49 UTC",
+  "update_time": "2026-12-31 03:56 UTC",
   "repos": [
+    {
+      "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "full_name": "huami1314/WCLab",
+      "html_url": "https://github.com/huami1314/WCLab",
+      "language": "Swift",
+      "color": "#F05138"
+    },
+    {
+      "description": "Dolphy Enhanced — Android multi-tool for wireless protocol research, NFC/RFID and hardware emulation. 15 languages, card database, streaming wordlists, AI module generator.",
+      "full_name": "cameleonnbss/dolphy-enhanced",
+      "html_url": "https://github.com/cameleonnbss/dolphy-enhanced",
+      "language": "Kotlin",
+      "color": "#A97BFF"
+    },
     {
       "description": "Run unmodified Linux CLI and GUI applications (Wayland and rootless X11) on non-rooted Android devices without Termux, proot/ptrace, or a virtual machine.",
       "full_name": "Era-Nova/oronix",
@@ -1528,7 +1542,7 @@
       "color": "#384d54"
     },
     {
-      "description": "🐳🐱 glash：专为 Docker / NAS / Linux / OpenWrt 打造的下一代一体化 Mihomo (Clash) 代理控制中心｜零配置开箱、延迟+IP风控智能选路、多机场融合、fw4 透明网关 ✨",
+      "description": "🐳🐱 glash：专为 Docker / NAS / Linux / OpenWrt / MacOS / Windows / Android 打造的下一代一体化 Mihomo (Clash) 代理控制中心｜零配置开箱、延迟+IP风控智能选路、多机场融合、fw4 透明网关 ✨",
       "full_name": "gangz1o/clash4docker",
       "html_url": "https://github.com/gangz1o/clash4docker",
       "language": "Go",
@@ -3005,7 +3019,7 @@
       "color": "#3572A5"
     },
     {
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
       "full_name": "clash-verge-rev/clash-verge-rev",
       "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "language": "Rust",
