@@ -1,6 +1,13 @@
 {
-  "update_time": "2027-01-01 04:09 UTC",
+  "update_time": "2027-01-02 03:45 UTC",
   "repos": [
+    {
+      "description": "用ESP32给红米手表上网",
+      "full_name": "xiazixua/esp32",
+      "html_url": "https://github.com/xiazixua/esp32",
+      "language": null,
+      "color": "#cccccc"
+    },
     {
       "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
       "full_name": "huami1314/WCLab",
@@ -1543,8 +1550,8 @@
     },
     {
       "description": "🐳🐱 glash：专为 Docker / NAS / Linux / OpenWrt / MacOS / Windows / Android 打造的下一代一体化 Mihomo (Clash) 代理控制中心｜零配置开箱、延迟+IP风控智能选路、多机场融合、fw4 透明网关 ✨",
-      "full_name": "gangz1o/clash4docker",
-      "html_url": "https://github.com/gangz1o/clash4docker",
+      "full_name": "gangz1o/glash",
+      "html_url": "https://github.com/gangz1o/glash",
       "language": "Go",
       "color": "#00ADD8"
     },
